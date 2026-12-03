@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-02",
     "title": "Post-quantum cryptography is still safe",
     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
