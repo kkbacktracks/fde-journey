@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Varlock is joining Cloudflare",
+    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-03",
     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
     "url": "https://blog.cloudflare.com/project-quantum-leap/",
