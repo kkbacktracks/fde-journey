@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "source": "Simon Willison",
+    "tag": "ai",
+    "why": "Top-ranked new post from Simon Willison.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-04",
     "title": "Varlock is joining Cloudflare",
     "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
