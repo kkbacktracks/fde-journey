@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
+    "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-05",
     "title": "Lenny's Podcast: Coding is solved—now what do we do?",
     "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
