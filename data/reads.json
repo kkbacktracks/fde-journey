@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "source": "Simon Willison",
+    "tag": "ai",
+    "why": "Top-ranked new post from Simon Willison.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-06",
     "title": "Quad9’s withdrawal from France: A canary in the coal mine",
     "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
