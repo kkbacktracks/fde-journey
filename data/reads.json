@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "source": "Netflix Tech Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Netflix Tech Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-07",
     "title": "A web app for running live transcription through Cohere Transcribe 2",
     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
