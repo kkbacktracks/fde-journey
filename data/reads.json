@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-08",
     "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
     "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
