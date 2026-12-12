@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "source": "Netflix Tech Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Netflix Tech Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-10",
     "title": "What we learned from scaling Git to 40 million repos in 3 months",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
