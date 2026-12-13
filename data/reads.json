@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-11",
     "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
     "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
