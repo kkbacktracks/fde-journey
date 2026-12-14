@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+    "url": "https://eugeneyan.com/speaking/neurips-2026",
+    "source": "Eugene Yan",
+    "tag": "ai",
+    "why": "Top-ranked new post from Eugene Yan.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-12",
     "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
     "url": "https://blog.cloudflare.com/pq-your-domain/",
