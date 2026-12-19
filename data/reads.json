@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "source": "Netflix Tech Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Netflix Tech Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-18",
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
