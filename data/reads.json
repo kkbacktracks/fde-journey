@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Observing BGP during an RPKI outage",
+    "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-19",
     "title": "Generative Recommendation at Netflix with Semantic IDs",
     "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
