@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Introducing global rate limiting",
+    "url": "https://blog.cloudflare.com/global-rate-limiting/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-20",
     "title": "Observing BGP during an RPKI outage",
     "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
