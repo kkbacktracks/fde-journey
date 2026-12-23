@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "url": "https://blog.cloudflare.com/autonomous-waf/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-22",
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
