@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-23",
     "title": "Introducing Autonomous WAF: The attack is in the pattern",
     "url": "https://blog.cloudflare.com/autonomous-waf/",
