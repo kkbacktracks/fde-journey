@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "2026 Year in Review",
+    "url": "https://eugeneyan.com/writing/2026-review",
+    "source": "Eugene Yan",
+    "tag": "ai",
+    "why": "Top-ranked new post from Eugene Yan.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-25",
     "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
