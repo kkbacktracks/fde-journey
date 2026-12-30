@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "source": "Cloudflare Blog",
+    "tag": "system-design",
+    "why": "Top-ranked new post from Cloudflare Blog.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-29",
     "title": "Datasette video advent calendar retrospective",
     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
