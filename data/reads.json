@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "source": "Simon Willison",
+    "tag": "ai",
+    "why": "Top-ranked new post from Simon Willison.",
+    "pickedBy": "score"
+  },
+  {
     "date": "2026-12-31",
     "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
